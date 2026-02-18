@@ -1,0 +1,47 @@
+.time-slots-card {
+  padding: 2rem !important;
+}
+
+.time-slots-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.time-slots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 1rem;
+}
+
+.time-slot {
+  padding: 1rem;
+  background: var(--bg-tertiary);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.time-slot:hover {
+  border-color: var(--accent-primary);
+  background: var(--bg-secondary);
+}
+
+.time-slot-selected {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border-color: var(--accent-primary);
+}
+
+.time-slot-time {
+  font-size: 1rem;
+  text-align: center;
+}
+
+.time-slots-empty {
+  text-align: center;
+  padding: 3rem 2rem !important;
+  color: var(--text-secondary);
+}

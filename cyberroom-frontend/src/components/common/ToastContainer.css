@@ -1,0 +1,41 @@
+.toast-container {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.toast-container > * {
+  pointer-events: all;
+  margin-bottom: 1rem;
+}
+
+.toast-success {
+  box-shadow: 
+    var(--shadow-2xl),
+    0 0 30px rgba(16, 185, 129, 0.2);
+}
+
+[data-theme='dark'] .toast-success {
+  box-shadow: 
+    var(--shadow-2xl),
+    0 0 40px rgba(16, 185, 129, 0.3);
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 
+      var(--shadow-2xl),
+      0 0 20px rgba(239, 68, 68, 0.3);
+  }
+  50% {
+    box-shadow: 
+      var(--shadow-2xl),
+      0 0 35px rgba(239, 68, 68, 0.5);
+  }
+}
+
+.toast-error {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

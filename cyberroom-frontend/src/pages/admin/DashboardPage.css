@@ -1,0 +1,37 @@
+.error-card,
+.no-data-card {
+  text-align: center;
+  padding: 3rem 2rem !important;
+}
+
+.error-card h2 {
+  color: var(--error);
+  margin-bottom: 1rem;
+}
+
+.error-card p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.retry-button {
+  padding: 0.75rem 1.5rem;
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.retry-button:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.no-data-card p {
+  color: var(--text-secondary);
+  font-size: 1.125rem;
+}
